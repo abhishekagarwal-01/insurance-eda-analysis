@@ -103,7 +103,3 @@ The analysis demonstrates how Python-based EDA and data visualization can help i
 
 Aspiring Data Analyst | Python | SQL | Excel | Power BI
 
-
-**Abhishek Agarwal**
-
-Aspiring Data Analyst | Python | SQL | Excel | Power BI
